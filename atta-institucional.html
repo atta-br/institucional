@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ATTA — Apresentação Institucional</title>
+<meta name="description" content="Conciliação de recebíveis de cartão com independência estrutural. A ATTA protege Caixa, Resultado e Balanço com tecnologia e especialistas dedicados. +R$100bi conciliados, +180 meios homologados."/>
+<meta property="og:title" content="ATTA — Governança Real na Conciliação de Recebíveis"/>
+<meta property="og:description" content="Independência estrutural para proteger Caixa, Resultado e Balanço. +R$100bi conciliados, +180 meios de pagamento homologados."/>
+<meta property="og:image" content="https://atta-br.com/og-atta.png"/>
+<meta property="og:url" content="https://atta-br.com/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="pt_BR"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="ATTA — Governança Real na Conciliação de Recebíveis"/>
+<meta name="twitter:description" content="Independência estrutural para proteger Caixa, Resultado e Balanço. +R$100bi conciliados, +180 meios homologados."/>
+<meta name="twitter:image" content="https://atta-br.com/og-atta.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#1a1a1a;color:#ffffff;font-family:'Inter',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+
+:root{
+  --dark:#1a1a1a;
+  --dark2:#111111;
+  --orange:#E87722;
+  --orange-lt:#F09040;
+  --orange-dim:rgba(232,119,34,0.12);
+  --orange-dim2:rgba(232,119,34,0.08);
+  --green:#3DAA71;
+  --green-dim:rgba(61,170,113,0.1);
+  --bg-light:#F2EEE8;
+  --bg-card:#FFFFFF;
+  --text-dark:#1a1a1a;
+  --text-mid:#444444;
+  --text-muted:#888888;
+  --border-light:#E0D8CE;
+  --border-dark:rgba(255,255,255,0.07);
+}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:300;height:60px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:rgba(17,17,17,0.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,0.06)}
+.nav-brand{display:flex;align-items:center;gap:9px}
+.nav-logo{font-size:1.05rem;font-weight:800;color:#fff;letter-spacing:0.05em}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{font-size:0.68rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.4);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#fff;background:var(--orange);padding:9px 20px;border-radius:3px;text-decoration:none;transition:background .2s}
+.nav-cta:hover{background:var(--orange-lt)}
+@media(max-width:720px){.nav-links{display:none}}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:grid;grid-template-columns:55% 45%;background:var(--dark2);padding-top:60px}
+.hero-left{padding:80px 5% 80px 7%;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.hero-left::before{content:'';position:absolute;bottom:-80px;left:-60px;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(232,119,34,0.1),transparent 65%);pointer-events:none}
+.hero-eyebrow{font-size:0.62rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--orange);margin-bottom:28px}
+.hero h1{font-size:clamp(2.4rem,5vw,4.2rem);font-weight:800;line-height:1.06;color:#fff;margin-bottom:0}
+.hero h1 span{color:var(--orange)}
+.hero-deco{width:60px;height:3px;background:var(--orange);margin:28px 0}
+.hero-sub{font-size:0.94rem;color:rgba(255,255,255,0.46);line-height:1.88;max-width:460px;margin-bottom:44px;font-weight:400}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.btn-orange{display:inline-flex;align-items:center;gap:9px;background:var(--orange);color:#fff;font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:13px 26px;border-radius:3px;text-decoration:none;transition:background .2s}
+.btn-orange:hover{background:var(--orange-lt)}
+.btn-ghost-dark{display:inline-flex;align-items:center;gap:9px;background:transparent;color:rgba(255,255,255,0.6);font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:13px 26px;border-radius:3px;text-decoration:none;border:1.5px solid rgba(255,255,255,0.18);transition:all .2s}
+.btn-ghost-dark:hover{border-color:#fff;color:#fff}
+.hero-note{margin-top:14px;font-size:0.66rem;color:rgba(255,255,255,0.22)}
+
+/* hero right — laranja sólido com círculos decorativos */
+.hero-right{background:var(--orange);display:flex;flex-direction:column;justify-content:center;padding:80px 6%;position:relative;overflow:hidden}
+.hero-right::before{content:'';position:absolute;bottom:-100px;right:-100px;width:380px;height:380px;border-radius:50%;background:rgba(0,0,0,0.1)}
+.hero-right::after{content:'';position:absolute;top:-60px;left:-60px;width:220px;height:220px;border-radius:50%;background:rgba(0,0,0,0.07)}
+.hero-stats{display:flex;flex-direction:column;gap:40px;position:relative;z-index:1}
+.hs-val{font-size:clamp(2.6rem,5vw,4rem);font-weight:900;color:#fff;line-height:1;display:block;letter-spacing:-0.02em}
+.hs-lbl{font-size:0.76rem;font-weight:500;color:rgba(255,255,255,0.78);display:block;margin-top:6px}
+
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr}
+  .hero-left{padding:68px 6% 40px}
+  .hero-right{padding:40px 6% 56px}
+  .hero-stats{flex-direction:row;flex-wrap:wrap;gap:24px}
+}
+
+/* ── SHARED UTILS ── */
+.eyebrow-o{font-size:0.62rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+.deco-line{width:60px;height:3px;background:var(--orange);margin-top:18px}
+
+/* ── PROBLEMA (dark) ── */
+.problem{background:var(--dark);padding:88px 6%}
+.p-inner{max-width:1100px;margin:0 auto}
+.problem h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:800;color:#fff;line-height:1.12;margin-bottom:10px}
+.problem h2 em{font-style:normal;color:var(--orange)}
+.p-sub{font-size:0.9rem;color:rgba(255,255,255,0.42);line-height:1.85;max-width:580px;margin-top:0}
+.p-grid{display:grid;grid-template-columns:1fr 1fr;margin-top:48px;border:1px solid rgba(255,255,255,0.07);border-radius:5px;overflow:hidden}
+.pg{padding:34px 30px}
+.pg-a{background:#111}
+.pg-b{background:#0d0d0d;border-left:1px solid rgba(255,255,255,0.06)}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:0.56rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;padding:4px 12px;border-radius:3px;margin-bottom:22px}
+.badge-no{background:rgba(224,82,82,0.1);border:1px solid rgba(224,82,82,0.2);color:#f07070}
+.badge-yes{background:var(--orange-dim);border:1px solid rgba(232,119,34,0.28);color:var(--orange)}
+.pg-ul{list-style:none;display:flex;flex-direction:column;gap:0}
+.pg-ul li{display:flex;align-items:flex-start;gap:11px;font-size:0.82rem;color:rgba(255,255,255,0.42);line-height:1.65;padding:11px 0;border-bottom:1px solid rgba(255,255,255,0.05)}
+.pg-ul li:last-child{border-bottom:none;padding-bottom:0}
+.ic-x{color:#f07070;flex-shrink:0;margin-top:3px}
+.ic-ok{color:var(--green);flex-shrink:0;margin-top:3px}
+.pg-ul .prod-li{flex-direction:column;gap:5px;align-items:flex-start}
+.pt{font-size:0.54rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:2px 9px;border-radius:2px;display:inline-block}
+.pt-vp{background:rgba(79,126,240,0.1);border:1px solid rgba(79,126,240,0.2);color:#7ea8ff}
+.pt-fz{background:var(--orange-dim);border:1px solid rgba(232,119,34,0.22);color:var(--orange)}
+.pt-co{background:rgba(61,170,113,0.1);border:1px solid rgba(61,170,113,0.22);color:#5de0ab}
+.callout{margin-top:26px;padding:18px 22px;background:rgba(79,126,240,0.07);border:1px solid rgba(79,126,240,0.16);border-radius:5px;display:flex;align-items:flex-start;gap:13px;font-size:0.84rem;color:rgba(255,255,255,0.48);line-height:1.75}
+@media(max-width:660px){.p-grid{grid-template-columns:1fr}.pg-b{border-left:none;border-top:1px solid rgba(255,255,255,0.07)}}
+
+/* ══ PRODUTOS ══ */
+
+/* bar divisória */
+.prod-bar{height:4px;background:linear-gradient(90deg,var(--orange) 0%,rgba(232,119,34,0.25) 100%)}
+
+/* header dark acima do produto */
+.ph{background:var(--dark);padding:80px 6% 44px}
+.ph-inner{max-width:1100px;margin:0 auto}
+.ph h2{font-size:clamp(1.75rem,3.2vw,2.6rem);font-weight:800;color:#fff;line-height:1.12;margin-bottom:12px}
+.ph h2 em{font-style:normal;color:var(--orange)}
+.ph-desc{font-size:0.9rem;color:rgba(255,255,255,0.4);line-height:1.88;max-width:680px}
+
+/* corpo produto — 2 col */
+.pb{padding:52px 6% 80px;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.pb.light-bg{background:var(--bg-light)}
+.pb.dark-bg{background:var(--dark)}
+@media(max-width:820px){.pb{grid-template-columns:1fr}}
+
+/* feature cards light */
+.fc-list{display:flex;flex-direction:column;gap:11px}
+.fc{background:#fff;border-radius:5px;padding:19px 21px;border-top:3px solid var(--orange);box-shadow:0 1px 8px rgba(0,0,0,0.06)}
+.fc h4{font-size:0.83rem;font-weight:700;color:var(--text-dark);margin-bottom:5px}
+.fc p{font-size:0.77rem;color:var(--text-muted);line-height:1.65}
+.fc-tag{display:inline-block;margin-top:7px;font-size:0.55rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:2px 9px;border-radius:2px;background:var(--orange-dim2);border:1px solid rgba(232,119,34,0.18);color:var(--orange)}
+
+/* feature cards dark */
+.fc-dark{background:rgba(255,255,255,0.03);border-radius:5px;padding:19px 21px;border-top:3px solid var(--orange);border-left:1px solid rgba(255,255,255,0.06);border-right:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06)}
+.fc-dark h4{font-size:0.83rem;font-weight:700;color:#fff;margin-bottom:5px}
+.fc-dark p{font-size:0.77rem;color:rgba(255,255,255,0.38);line-height:1.65}
+
+/* ── VP PANEL ── */
+.vp-panel{background:#111;border-radius:7px;overflow:hidden;border:1px solid rgba(255,255,255,0.07)}
+.vp-ph{padding:14px 18px;border-bottom:1px solid rgba(255,255,255,0.06);display:flex;align-items:center;gap:8px}
+.vp-dots{display:flex;gap:5px}
+.vp-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,0.12)}
+.vp-ptitle{font-size:0.54rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.22)}
+.vp-body{padding:18px}
+.vp-metrics{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:9px}
+.vp-m{padding:12px 14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:4px}
+.vp-m.hi{background:var(--orange-dim);border-color:rgba(232,119,34,0.22)}
+.vp-mval{font-size:1.35rem;font-weight:800;color:#fff;line-height:1;margin-bottom:3px}
+.vp-mval.g{color:#5de0ab}.vp-mval.o{color:var(--orange)}
+.vp-mlbl{font-size:0.5rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.24)}
+.vp-bars{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:4px;padding:13px 14px;margin-bottom:9px}
+.vp-btitle{font-size:0.5rem;font-weight:700;letter-spacing:0.13em;text-transform:uppercase;color:rgba(255,255,255,0.2);margin-bottom:11px}
+.vp-brow{display:flex;align-items:center;gap:7px;margin-bottom:6px}
+.vp-brow:last-child{margin-bottom:0}
+.vp-bnm{font-size:0.6rem;color:rgba(255,255,255,0.3);width:88px;flex-shrink:0}
+.vp-btrack{flex:1;height:3px;background:rgba(255,255,255,0.07);border-radius:2px;overflow:hidden}
+.vp-bfill{height:100%;border-radius:2px}
+.vp-bfill.o{background:var(--orange)}.vp-bfill.g{background:#3DAA71}.vp-bfill.r{background:#e05252}
+.vp-bpct{font-size:0.58rem;font-weight:700;color:rgba(255,255,255,0.3);width:25px;text-align:right;flex-shrink:0}
+.vp-strip{display:grid;grid-template-columns:1fr 1px 1fr 1px 1fr;align-items:center;background:rgba(232,119,34,0.06);border:1px solid rgba(232,119,34,0.14);border-radius:4px;padding:11px 6px}
+.vp-sdiv{background:rgba(255,255,255,0.1);height:18px;width:1px}
+.vp-si{text-align:center}
+.vp-sval{font-size:0.86rem;font-weight:800;color:#fff;display:block}
+.vp-sval.g{color:#5de0ab}
+.vp-slbl{font-size:0.48rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.22);display:block;margin-top:2px}
+
+/* ── FZ PANEL ── */
+.fz-panel{display:flex;flex-direction:column;gap:10px}
+.fz-fronts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.07);border-radius:5px;overflow:hidden}
+.fzf{background:#111;padding:22px 20px}
+.fzf:last-child{border-left:1px solid rgba(255,255,255,0.06)}
+.fzf-n{font-size:1.8rem;font-weight:900;color:rgba(232,119,34,0.2);line-height:1;margin-bottom:10px}
+.fzf h4{font-size:0.82rem;font-weight:700;color:#fff;margin-bottom:7px}
+.fzf p{font-size:0.72rem;color:rgba(255,255,255,0.37);line-height:1.65}
+.fzf-badge{display:inline-block;margin-top:10px;font-size:0.54rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:2px}
+.fzf-badge.r{background:rgba(224,82,82,0.1);border:1px solid rgba(224,82,82,0.2);color:#f07070}
+.fzf-badge.o{background:var(--orange-dim);border:1px solid rgba(232,119,34,0.2);color:var(--orange)}
+.fz-steps{border:1px solid rgba(255,255,255,0.07);border-radius:5px;overflow:hidden}
+.fz-step{display:flex;align-items:flex-start;gap:13px;padding:13px 16px;background:rgba(255,255,255,0.02);border-bottom:1px solid rgba(255,255,255,0.05)}
+.fz-step:last-child{border-bottom:none}
+.fz-n{font-size:1.3rem;font-weight:900;color:rgba(232,119,34,0.28);flex-shrink:0;width:20px;line-height:1.2}
+.fz-b h5{font-size:0.76rem;font-weight:700;color:#fff;margin-bottom:2px}
+.fz-b p{font-size:0.68rem;color:rgba(255,255,255,0.36);line-height:1.55}
+.fz-fee{background:#0a1f14;border:1.5px solid #3DAA71;border-radius:5px;padding:20px 22px}
+.fz-fee-top{font-size:0.6rem;font-weight:700;letter-spacing:0.13em;text-transform:uppercase;color:#5de0ab;margin-bottom:16px;display:flex;align-items:center;gap:7px}
+.fz-fee-row{display:flex;gap:0;border:1px solid rgba(61,170,113,0.3);border-radius:4px;overflow:hidden;background:rgba(61,170,113,0.08)}
+.fz-fm{flex:1;padding:14px 8px;text-align:center;border-right:1px solid rgba(61,170,113,0.25)}
+.fz-fm:last-child{border-right:none}
+.fz-fval{font-size:1.35rem;font-weight:900;color:#fff;display:block;line-height:1}
+.fz-flbl{font-size:0.5rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.5);display:block;margin-top:5px}
+
+/* ── CO PANEL ── */
+.co-panel{display:flex;flex-direction:column;gap:10px}
+.co-mods{border:1px solid rgba(255,255,255,0.07);border-radius:5px;overflow:hidden}
+.co-mod{display:flex;align-items:center;gap:13px;padding:12px 15px;border-bottom:1px solid rgba(255,255,255,0.05);background:rgba(255,255,255,0.02)}
+.co-mod:last-child{border-bottom:none}
+.co-icon{width:30px;height:30px;border-radius:3px;background:var(--orange-dim);border:1px solid rgba(232,119,34,0.18);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--orange)}
+.co-mod h5{font-size:0.74rem;font-weight:700;color:#fff;margin-bottom:1px}
+.co-mod p{font-size:0.63rem;color:rgba(255,255,255,0.33)}
+.co-vs{border:1px solid rgba(255,255,255,0.07);border-radius:5px;overflow:hidden}
+.co-vs-head{display:grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,0.03)}
+.co-vh{padding:9px 14px;font-size:0.54rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase}
+.co-vh.bad{color:#f07070;border-right:1px solid rgba(255,255,255,0.06)}
+.co-vh.good{color:#5de0ab}
+.co-vrow{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(255,255,255,0.05)}
+.co-vcell{padding:10px 14px;font-size:0.72rem;line-height:1.5;border-right:1px solid rgba(255,255,255,0.05)}
+.co-vcell:last-child{border-right:none}
+.co-vcell.bt{color:rgba(232,119,34,0.7)}
+.co-vcell.gt{color:rgba(61,170,113,0.8)}
+.co-note{padding:11px 14px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.07);border-radius:4px;font-size:0.7rem;color:rgba(255,255,255,0.28)}
+.co-note span{color:var(--orange);font-weight:600}
+
+/* ── RISCO (light) ── */
+.risk{background:var(--bg-light);padding:88px 6%}
+.risk-inner{max-width:1100px;margin:0 auto}
+.risk h2{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:800;color:var(--text-dark);line-height:1.12;margin-bottom:8px}
+.risk h2 em{font-style:normal;color:var(--orange)}
+.risk-sub{font-size:0.88rem;color:var(--text-muted);line-height:1.75;max-width:580px;margin-top:14px;margin-bottom:44px}
+.risk-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--border-light);border-radius:5px;overflow:hidden}
+.rc{background:#fff;padding:26px 22px;border-right:1px solid var(--border-light);border-top:3px solid var(--orange)}
+.rc:first-child{border-top-color:var(--orange)}
+.rc:nth-child(2){border-top-color:#E05252}
+.rc:nth-child(3){border-top-color:#F59E0B}
+.rc:last-child{border-top-color:var(--green);border-right:none}
+.rc-n{font-size:2rem;font-weight:900;color:rgba(232,119,34,0.14);line-height:1;margin-bottom:13px}
+.rc h4{font-size:0.8rem;font-weight:700;color:var(--text-dark);margin-bottom:7px}
+.rc p{font-size:0.74rem;color:var(--text-muted);line-height:1.7}
+.rc-badge{display:inline-block;margin-top:11px;font-size:0.54rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:2px}
+.rc:first-child .rc-badge{background:var(--orange-dim2);color:var(--orange);border:1px solid rgba(232,119,34,0.18)}
+.rc:nth-child(2) .rc-badge{background:rgba(224,82,82,0.07);color:#E05252;border:1px solid rgba(224,82,82,0.18)}
+.rc:nth-child(3) .rc-badge{background:rgba(245,158,11,0.07);color:#D97706;border:1px solid rgba(245,158,11,0.18)}
+.rc:last-child .rc-badge{background:rgba(61,170,113,0.08);color:var(--green);border:1px solid rgba(61,170,113,0.18)}
+@media(max-width:820px){.risk-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.risk-grid{grid-template-columns:1fr}}
+
+/* ── TABELA COMPARATIVA (light) ── */
+.compare{background:var(--bg-light);padding:88px 6% 88px}
+.compare-inner{max-width:1100px;margin:0 auto}
+.compare h2{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:800;color:var(--text-dark);line-height:1.12;margin-bottom:10px}
+.compare h2 em{font-style:normal;color:var(--orange)}
+.compare-sub{font-size:0.87rem;color:var(--text-muted);margin-bottom:32px;line-height:1.7}
+.ct{width:100%;border-collapse:collapse;border:1px solid var(--border-light);border-radius:5px;overflow:hidden;font-size:0.81rem}
+.ct thead tr{background:var(--dark2)}
+.ct thead th{padding:13px 16px;text-align:left;font-size:0.58rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.45)}
+.ct thead th:last-child{background:var(--orange);color:#fff}
+.ct tbody tr{border-bottom:1px solid var(--border-light)}
+.ct tbody tr:last-child{border-bottom:none}
+.ct tbody td{padding:12px 16px;line-height:1.55;vertical-align:top}
+.ct td:first-child{font-weight:700;color:var(--text-dark);width:22%}
+.ct td:nth-child(2){color:#E05252;font-weight:500}
+.ct td:last-child{color:var(--green);font-weight:600}
+.ct tbody tr:nth-child(even){background:rgba(0,0,0,0.015)}
+.ct-footer{margin-top:14px;padding:13px 16px;background:var(--dark2);border-radius:4px;font-size:0.73rem;color:rgba(255,255,255,0.38)}
+.ct-footer span{color:var(--orange);font-weight:600}
+
+/* ── CTA FINAL ── */
+.cta{background:var(--dark2);padding:100px 6%;position:relative;overflow:hidden}
+.cta::before{content:'';position:absolute;top:-120px;right:-120px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(232,119,34,0.07),transparent 65%);pointer-events:none}
+.cta-inner{max-width:660px;margin:0 auto;text-align:center;position:relative;z-index:2}
+.cta-eyebrow{font-size:0.6rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--orange);margin-bottom:22px;display:flex;align-items:center;justify-content:center;gap:13px}
+.cta-eyebrow::before,.cta-eyebrow::after{content:'';display:block;width:26px;height:2px;background:var(--orange)}
+.cta h2{font-size:clamp(2rem,5vw,3.6rem);font-weight:900;line-height:1.08;color:#fff;margin-bottom:14px;letter-spacing:-0.02em}
+.cta h2 em{font-style:normal;color:var(--orange)}
+.cta-sub{font-size:0.9rem;color:rgba(255,255,255,0.4);max-width:420px;margin:0 auto 36px;line-height:1.88}
+.cta-pills{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;margin-bottom:34px}
+.cpill{font-size:0.6rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:3px;display:flex;align-items:center;gap:5px}
+.cpill.p1{background:rgba(79,126,240,0.1);color:#7ea8ff;border:1px solid rgba(79,126,240,0.18)}
+.cpill.p2{background:var(--orange-dim);color:var(--orange);border:1px solid rgba(232,119,34,0.22)}
+.cpill.p3{background:rgba(61,170,113,0.1);color:#5de0ab;border:1px solid rgba(61,170,113,0.2)}
+.cdot{width:5px;height:5px;border-radius:50%}
+.cta-note{margin-top:13px;font-size:0.66rem;color:rgba(255,255,255,0.2)}
+
+/* ── FOOTER ── */
+footer{background:#080808;padding:26px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(255,255,255,0.06)}
+.f-brand{display:flex;align-items:center;gap:8px}
+.f-lt{font-size:0.96rem;font-weight:800;color:rgba(255,255,255,0.32);letter-spacing:0.05em}
+.f-right{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+footer a{font-size:0.68rem;color:rgba(232,119,34,0.55);text-decoration:none}
+footer a:hover{color:var(--orange)}
+footer p{font-size:0.62rem;color:rgba(255,255,255,0.16)}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .58s ease,transform .58s ease}
+.reveal.on{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* full-width wrapper for light/dark alternation */
+.full-light{background:var(--bg-light)}
+.full-dark{background:var(--dark)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="data:image/png;base64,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" alt="ATTA" style="height:32px;width:auto;display:block"/>
+  </div>
+  <div class="nav-links">
+    <a href="#co">Conciliador</a>
+    <a href="#vp">Vector Prime</a>
+    <a href="#fz">FeeZero</a>
+    <a href="#risco">Governança</a>
+    <a href="#lacuna">A Lacuna</a>
+  </div>
+  <a href="mailto:gisela@atta-br.com" class="nav-cta">Falar com a ATTA</a>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow reveal">Apresentação Institucional</div>
+    <h1 class="reveal d1">O Risco Está<br/>Nos <span>Recebíveis.</span></h1>
+    <div class="hero-deco reveal d1"></div>
+    <p class="hero-sub reveal d2">Governança real e automação total na conciliação de recebíveis de cartão — independência estrutural para proteger Caixa, Resultado e Balanço.</p>
+  </div>
+  <div class="hero-right">
+    <div class="hero-stats">
+      <div class="reveal"><span class="hs-val">+R$100bi</span><span class="hs-lbl">em transações conciliadas</span></div>
+      <div class="reveal d1"><span class="hs-val">+20 anos</span><span class="hs-lbl">de experiência no setor</span></div>
+      <div class="reveal d2"><span class="hs-val">+180</span><span class="hs-lbl">meios de pagamento homologados</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CO ══ -->
+<div class="prod-bar"></div>
+<div class="full-dark" id="co">
+  <div class="ph">
+    <div class="ph-inner">
+      <div class="eyebrow-o">Conciliador ATTA</div>
+      <h2 class="reveal">100% customizável. <em>Independência estrutural.</em> Automação total.</h2>
+      <p class="ph-desc reveal d1">Conciliadores vinculados como Equals, Braspag, Auttar e Concil respondem ao mesmo grupo da adquirente — o interesse do cliente não é prioridade. O ATTA Conciliador trabalha exclusivamente para a sua empresa.</p>
+      <div class="deco-line reveal d1"></div>
+    </div>
+  </div>
+  <div class="pb dark-bg reveal">
+    <div class="fc-list">
+      <div class="fc-dark"><h4>Independência estrutural total</h4><p>Zero vínculo com adquirentes. Sem conflito de interesse. Governança exclusivamente do cliente — não do financiador.</p></div>
+      <div class="fc-dark"><h4>Automação de ponta a ponta</h4><p>+180 meios homologados. Integrado a SAP, Oracle, TOTVS e demais ERPs. Rastreabilidade completa para auditoria interna e externa.</p></div>
+      <div class="fc-dark"><h4>Módulos independentes e escaláveis</h4><p>Cada módulo entrega valor imediato e se integra ao próximo sem fricção. Customizável para qualquer porte e estrutura operacional.</p></div>
+      <div class="fc-dark"><h4>Implementação em 10 dias por módulo</h4><p>Módulo 1 (Adquirentes) + Módulo 2 (ERP e Bancos) — cada um em 10 dias. Add-ons de automação e gestão ativa disponíveis.</p></div>
+    </div>
+    <div class="co-panel">
+      <div class="co-mods" style="background:#111">
+        <div class="co-mod"><div class="co-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></div><div><h5>Módulo 1 — Adquirentes <span style="color:var(--orange);font-weight:600;font-size:0.58rem">⏱ 10 dias</span></h5><p>Recebimentos, MDR e POS, cancelamentos, chargebacks, saldo aberto</p></div></div>
+        <div class="co-mod"><div class="co-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><div><h5>Módulo 2 — ERP e Bancos <span style="color:var(--orange);font-weight:600;font-size:0.58rem">⏱ 10 dias</span></h5><p>Captura, depósitos, Carta Saldo para auditoria, provisão e baixa</p></div></div>
+        <div class="co-mod"><div class="co-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div><h5>Add-ons — Automações Complementares</h5><p>Cash Flow automatizado, arquivos de provisão e baixa para o ERP</p></div></div>
+        <div class="co-mod"><div class="co-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h5>Serviços — Gestão Ativa e Monitoramento</h5><p>Perdas, interação com adquirentes, contratos de cessão e gravame</p></div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.07);border-radius:5px;overflow:hidden;margin-top:10px">
+        <div style="background:#111;padding:20px 16px;text-align:center">
+          <div style="font-size:1.6rem;font-weight:900;color:#fff;line-height:1">+180</div>
+          <div style="font-size:0.52rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-top:6px">Meios homologados</div>
+        </div>
+        <div style="background:#0e0e0e;padding:20px 16px;text-align:center;border-left:1px solid rgba(255,255,255,0.06)">
+          <div style="font-size:1.6rem;font-weight:900;color:var(--orange);line-height:1">10 dias</div>
+          <div style="font-size:0.52rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-top:6px">Por módulo</div>
+        </div>
+        <div style="background:#111;padding:20px 16px;text-align:center;border-left:1px solid rgba(255,255,255,0.06)">
+          <div style="font-size:1.6rem;font-weight:900;color:#fff;line-height:1">Zero</div>
+          <div style="font-size:0.52rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-top:6px">Conflito de interesse</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ RISCO ESTRUTURAL ══ -->
+<section class="compare reveal" id="risco">
+  <div class="compare-inner">
+    <div class="eyebrow-o">Risco Estrutural</div>
+    <h2>Conciliadores vinculados não têm <em>governança independente.</em></h2>
+    <p class="compare-sub">Quando o conciliador responde ao mesmo grupo da adquirente, o interesse do cliente não é prioridade estrutural.</p>
+    <table class="ct">
+      <thead>
+        <tr>
+          <th>Critério</th>
+          <th>Vinculado à Adquirente</th>
+          <th>ATTA — Foco Exclusivo em Governança</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Core do negócio</td><td>Adquirir e antecipar recebíveis</td><td>Validar dados e proteger governança</td></tr>
+        <tr><td>Foco principal</td><td>Taxas e receita financeira própria</td><td>Governança do cliente</td></tr>
+        <tr><td>Risco ao caixa</td><td>Distorções absorvidas no ERP</td><td>Proteção ativa do fluxo de caixa</td></tr>
+        <tr><td>Conflito de interesse</td><td>Estrutural — mesmo grupo econômico</td><td>Zero — independência total</td></tr>
+      </tbody>
+    </table>
+    <div class="ct-footer">Conciliadores vinculados: <span>Equals (Stone) · Braspag (Cielo) · Auttar (Getnet) · Concil (PagBank/PagSeguro)</span></div>
+  </div>
+</section>
+
+<!-- ══ IMPACTO FINANCEIRO ══ -->
+<section class="risk reveal" id="impacto">
+  <div class="risk-inner">
+    <div class="eyebrow-o">Impacto Financeiro</div>
+    <h2>Onde o risco estrutural afeta <em>Caixa e Balanço.</em></h2>
+    <div class="deco-line"></div>
+    <p class="risk-sub">Quando não há foco exclusivo na governança, o impacto aparece no caixa, no resultado e no balanço.</p>
+    <div class="risk-grid">
+      <div class="rc"><div class="rc-n">01</div><h4>Liquidez — Reservas e Bloqueios</h4><p>Redução imediata da liquidez disponível com dependência exclusiva da adquirente — sem validação independente.</p><span class="rc-badge">Caixa</span></div>
+      <div class="rc"><div class="rc-n">02</div><h4>Resultado — Chargebacks e Ajustes</h4><p>Débitos não legítimos que reduzem a receita esperada. Lançamentos duplicados ou sem lastro passam despercebidos.</p><span class="rc-badge">Receita</span></div>
+      <div class="rc"><div class="rc-n">03</div><h4>Capital — Cessões e Antecipações</h4><p>Recebíveis tomados acima do contratado. Taxa efetiva maior que a negociada — custo real invisível para o CFO.</p><span class="rc-badge">Cessão</span></div>
+      <div class="rc"><div class="rc-n">04</div><h4>Balanço — Auditoria e Demonstrativos</h4><p>Risco na qualidade da informação contábil. Carta Saldo não fecha — ressalvas de auditoria e impacto no balanço.</p><span class="rc-badge">Auditoria</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ A LACUNA ══ -->
+<section class="problem reveal" id="lacuna">
+  <div class="p-inner">
+    <div class="eyebrow-o">A Lacuna</div>
+    <h2>ERP e Conciliador juntos —<br/>e ainda assim um <em>ponto cego.</em></h2>
+    <div class="deco-line"></div>
+    <p class="p-sub" style="margin-top:16px">ERP registra o contábil. Conciliador verifica o operacional. Nenhum dos dois revela a posição real de liquidez — nem o que o financiador pode estar retendo a mais nos seus recebíveis.</p>
+    <div class="p-grid">
+      <div class="pg pg-a">
+        <span class="badge badge-no">
+          <svg width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          ERP + Conciliador — o que não capturam
+        </span>
+        <ul class="pg-ul">
+          <li><svg class="ic-x" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Posição real de liquidez — do faturamento ao caixa efetivamente disponível</li>
+          <li><svg class="ic-x" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Cessões e gravames constituídos nas registradoras — B3 e demais</li>
+          <li><svg class="ic-x" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Valores liquidados a maior pelo financiador ao longo do contrato</li>
+          <li><svg class="ic-x" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Recebíveis bloqueados além do que o contrato de cessão permite</li>
+          <li><svg class="ic-x" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Conflito de interesse estrutural — o conciliador trabalha para o financiador</li>
+        </ul>
+      </div>
+      <div class="pg pg-b">
+        <span class="badge badge-yes">
+          <svg width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+          ATTA preenche a lacuna
+        </span>
+        <ul class="pg-ul">
+          <li class="prod-li">
+            <span class="pt pt-co">Conciliador ATTA</span>
+            <span style="font-size:0.8rem;color:rgba(255,255,255,0.4);line-height:1.6">Automação de ponta a ponta com independência estrutural total — sem vínculo com adquirentes.</span>
+          </li>
+          <li class="prod-li">
+            <span class="pt pt-vp">Vector Prime</span>
+            <span style="font-size:0.8rem;color:rgba(255,255,255,0.4);line-height:1.6">Visão real de liquidez e posição de garantias nas registradoras — em tempo real, independente do ERP.</span>
+          </li>
+          <li class="prod-li">
+            <span class="pt pt-fz">FeeZero Cessão</span>
+            <span style="font-size:0.8rem;color:rgba(255,255,255,0.4);line-height:1.6">Recuperação de valores liquidados a maior e liberação de bloqueios além do contrato. 100% success fee.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#7ea8ff" stroke-width="2" stroke-linecap="round" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      A reserva financeira em recebíveis pode ultrapassar <strong style="color:#fff">&nbsp;70% do volume&nbsp;</strong> dependendo da adquirente — bloqueando capital que a empresa acredita disponível. A ATTA não substitui ERP nem conciliador: é a camada de governança que faltava.
+    </div>
+  </div>
+</section>
+
+<!-- ══ VP ══ -->
+<div class="prod-bar"></div>
+<div class="full-dark" id="vp">
+  <div class="ph">
+    <div class="ph-inner">
+      <div class="eyebrow-o">Vector Prime</div>
+      <h2 class="reveal">Além da conciliação: visão da <em>liquidez real</em><br/>e das garantias constituídas.</h2>
+      <p class="ph-desc reveal d1">O Vector Prime integra adquirentes e a registradora B3 em uma camada única — entregando entradas de caixa livres no futuro e a posição exata de garantias constituídas nas registradoras. Implantação em 3 a 5 dias, sem projeto de TI.</p>
+      <div class="deco-line reveal d1"></div>
+    </div>
+  </div>
+  <div class="pb dark-bg reveal">
+    <div class="fc-list">
+      <div class="fc-dark"><h4>Liquidez real em tempo real</h4><p>Consolida adquirentes e B3 em uma visão única — mostrando o que efetivamente entra no caixa, descontando antecipações, taxas e ajustes invisíveis no ERP.</p></div>
+      <div class="fc-dark"><h4>Posição de garantias nas registradoras</h4><p>Mapeia todos os gravames e cessões na B3 — mostrando exatamente quanto está comprometido e o que está livre para operar.</p></div>
+      <div class="fc-dark"><h4>Dashboard diário de Cash Inflow</h4><p>Visão executiva independente do ERP. Governança de liquidez para CFOs tomarem decisões rápidas e seguras — sem depender dos sistemas internos.</p></div>
+      <div class="fc-dark"><h4>+180 meios — deploy em 3 a 5 dias</h4><p>Extratos diretos das adquirentes e B3. Operação plena sem participação do time interno — zero fricção.</p></div>
+    </div>
+    <div class="vp-panel">
+      <div class="vp-ph">
+        <div class="vp-dots"><div class="vp-dot"></div><div class="vp-dot"></div><div class="vp-dot"></div></div>
+        <span class="vp-ptitle">Painel Vector Prime — Liquidez Real vs Declarada</span>
+      </div>
+      <div class="vp-body">
+        <div class="vp-metrics">
+          <div class="vp-m hi"><div class="vp-mval g">R$ 4,8M</div><div class="vp-mlbl">Liquidez real</div></div>
+          <div class="vp-m"><div class="vp-mval o">−18%</div><div class="vp-mlbl">Distorção vs ERP</div></div>
+          <div class="vp-m"><div class="vp-mval o">R$ 1,2M</div><div class="vp-mlbl">Garantias B3</div></div>
+          <div class="vp-m"><div class="vp-mval">+180</div><div class="vp-mlbl">Meios</div></div>
+        </div>
+        <div class="vp-bars">
+          <div class="vp-btitle">Visibilidade por camada financeira</div>
+          <div class="vp-brow"><span class="vp-bnm">Adquirentes</span><div class="vp-btrack"><div class="vp-bfill o" style="width:92%"></div></div><span class="vp-bpct">92%</span></div>
+          <div class="vp-brow"><span class="vp-bnm">B3 / Registrad.</span><div class="vp-btrack"><div class="vp-bfill g" style="width:87%"></div></div><span class="vp-bpct">87%</span></div>
+          <div class="vp-brow"><span class="vp-bnm">Cessões ativas</span><div class="vp-btrack"><div class="vp-bfill o" style="width:78%"></div></div><span class="vp-bpct">78%</span></div>
+          <div class="vp-brow"><span class="vp-bnm">Planilhas</span><div class="vp-btrack"><div class="vp-bfill r" style="width:22%"></div></div><span class="vp-bpct" style="color:#e05252">22%</span></div>
+        </div>
+        <div class="vp-strip">
+          <div class="vp-si"><span class="vp-sval g">Real time</span><span class="vp-slbl">Atualização</span></div>
+          <div class="vp-sdiv"></div>
+          <div class="vp-si"><span class="vp-sval">5 dias</span><span class="vp-slbl">Deploy</span></div>
+          <div class="vp-sdiv"></div>
+          <div class="vp-si"><span class="vp-sval g">Zero</span><span class="vp-slbl">TI interno</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FZ ══ -->
+<div class="prod-bar"></div>
+<div class="full-light" id="fz">
+  <div class="ph" style="background:var(--dark)">
+    <div class="ph-inner">
+      <div class="eyebrow-o">FeeZero Cessão</div>
+      <h2 class="reveal">Se sua empresa tem cessão de recebíveis,<br/>o financiador pode ter retido <em>mais do que devia.</em></h2>
+      <p class="ph-desc reveal d1">Metodologia de levantamento baseada em know-how financeiro e tecnologia — que atua em duas frentes de recuperação de caixa. R$ 0 de custo inicial, 100% success fee.</p>
+      <div class="deco-line reveal d1"></div>
+    </div>
+  </div>
+  <div class="pb light-bg reveal">
+    <div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border-light);border:1px solid var(--border-light);border-radius:5px;overflow:hidden;margin-bottom:14px">
+        <div style="background:#fff;padding:24px 20px;border-top:3px solid #E05252">
+          <div style="font-size:1.8rem;font-weight:900;color:rgba(232,119,34,0.15);line-height:1;margin-bottom:10px">01</div>
+          <h4 style="font-size:0.83rem;font-weight:700;color:var(--text-dark);margin-bottom:7px">Valores liquidados a maior</h4>
+          <p style="font-size:0.74rem;color:var(--text-muted);line-height:1.68">O financiador pode ter descontado além do acordado em cada liquidação. A FeeZero reconstrói registro por registro — e apura o montante cobrado indevidamente.</p>
+          <span style="display:inline-block;margin-top:10px;font-size:0.54rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:2px;background:rgba(224,82,82,0.07);border:1px solid rgba(224,82,82,0.18);color:#E05252">Recuperação de valores passados</span>
+        </div>
+        <div style="background:#fff;padding:24px 20px;border-top:3px solid var(--orange);border-left:1px solid var(--border-light)">
+          <div style="font-size:1.8rem;font-weight:900;color:rgba(232,119,34,0.15);line-height:1;margin-bottom:10px">02</div>
+          <h4 style="font-size:0.83rem;font-weight:700;color:var(--text-dark);margin-bottom:7px">Recebíveis bloqueados além do contrato</h4>
+          <p style="font-size:0.74rem;color:var(--text-muted);line-height:1.68">Cessões nas registradoras podem ultrapassar o limite contratual — capital travado sem respaldo. A FeeZero quantifica e viabiliza a liberação.</p>
+          <span style="display:inline-block;margin-top:10px;font-size:0.54rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:2px;background:var(--orange-dim2);border:1px solid rgba(232,119,34,0.18);color:var(--orange)">Liberação de garantias excessivas</span>
+        </div>
+      </div>
+      <div style="padding:14px 18px;background:#fff;border:1px solid var(--border-light);border-left:3px solid var(--orange);border-radius:4px">
+        <div style="font-size:0.6rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--orange);margin-bottom:5px">Antes de tudo</div>
+        <p style="font-size:0.79rem;color:var(--text-muted);line-height:1.72">Sua empresa tem ou teve contrato de cessão com adquirente ou banco? Existe probabilidade real de que o financiador tenha retido valores além do contratado — em liquidações já realizadas ou em recebíveis ainda bloqueados nas registradoras.</p>
+      </div>
+    </div>
+    <div class="fz-panel">
+      <div class="fz-steps" style="background:#1a1a1a">
+        <div class="fz-step"><div class="fz-n">1</div><div class="fz-b"><h5>Levantamento</h5><p>Extratos de liquidação e posição de garantias nas registradoras. Sem custo, sem TI.</p></div></div>
+        <div class="fz-step"><div class="fz-n">2</div><div class="fz-b"><h5>Reconstrução</h5><p>Cada liquidação recalculada pelos termos contratuais — registro por registro.</p></div></div>
+        <div class="fz-step"><div class="fz-n">3</div><div class="fz-b"><h5>Evidenciação</h5><p>Dossiê técnico com valor apurado e base documental. Metodologia financeira.</p></div></div>
+        <div class="fz-step"><div class="fz-n">4</div><div class="fz-b"><h5>Recuperação</h5><p>ATTA apoia a negociação até o crédito em conta ou liberação da garantia.</p></div></div>
+      </div>
+      <div class="fz-fee" style="margin-top:0">
+        <div class="fz-fee-top">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+          Modelo 100% Success Fee — sem risco para a empresa
+        </div>
+        <div class="fz-fee-row">
+          <div class="fz-fm"><span class="fz-fval">R$ 0</span><span class="fz-flbl">Custo inicial</span></div>
+          <div class="fz-fm"><span class="fz-fval">5 anos</span><span class="fz-flbl">Retroativo</span></div>
+          <div class="fz-fm"><span class="fz-fval">+Caixa</span><span class="fz-flbl">Resultado</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="f-brand">
+    <img src="data:image/png;base64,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" alt="ATTA" style="height:28px;width:auto;display:block;opacity:0.55"/>
+  </div>
+  <div class="f-right">
+    <a href="mailto:gisela@atta-br.com">gisela@atta-br.com</a>
+    <p>Governança real na conciliação de recebíveis de cartão · © 2026 ATTA</p>
+  </div>
+</footer>
+
+<script>
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); } });
+}, {threshold: 0.05});
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
